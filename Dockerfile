@@ -36,7 +36,11 @@ ENV NODE_ENV=production \
     HOSTNAME=0.0.0.0 \
     DATABASE_PATH=/data/glaivedle.db
 
-RUN addgroup -S -g 1001 app && adduser -S -u 1001 -G app app \
+# the standalone server only needs node: drop the bundled npm/npx/corepack (image-scan findings
+# in their undici / brace-expansion copies)
+RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/corepack \
+      /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
+    && addgroup -S -g 1001 app && adduser -S -u 1001 -G app app \
     && mkdir -p /data && chown app:app /data
 
 COPY --from=build --chown=app:app /app/.next/standalone ./

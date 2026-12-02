@@ -5,6 +5,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [0.5.4] - 2026-12-02
+
+### Security
+
+- The production image no longer ships npm, npx or corepack (the server only needs node). Their bundled
+  undici 6.28.0 and brace-expansion 5.0.9 were flagged by the image scan.
+
 ## [0.5.3] - 2026-11-18
 
 ### Changed
@@ -129,7 +136,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - glaive "God Save The Three" theme, mobile-first layout.
 - Docker image, Docker Compose file and Coolify instructions; health endpoint.
 
-[Unreleased]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.3...HEAD
+[Unreleased]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.4...HEAD
+[0.5.4]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.3...v0.5.4
 [0.5.3]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.0...v0.5.1
