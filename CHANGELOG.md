@@ -5,6 +5,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [0.5.5] - 2026-12-03
+
+### Security
+
+- The production image installs Alpine's security updates (openssl, busybox, zlib).
+
 ## [0.5.4] - 2026-12-02
 
 ### Security
@@ -136,7 +142,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - glaive "God Save The Three" theme, mobile-first layout.
 - Docker image, Docker Compose file and Coolify instructions; health endpoint.
 
-[Unreleased]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.4...HEAD
+[Unreleased]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.5...HEAD
+[0.5.5]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.4...v0.5.5
 [0.5.4]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.3...v0.5.4
 [0.5.3]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/SEMLUVSFOOD/glaivedle/compare/v0.5.1...v0.5.2
